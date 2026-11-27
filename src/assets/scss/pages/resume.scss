@@ -320,6 +320,10 @@ $text-muted: rgb(78, 83, 93);
             line-height: 1.35;
             margin-top: 1px;
 
+            u {
+                text-underline-offset: 3px;
+            }
+
             a {
                 color: $black;
                 text-decoration: none;
