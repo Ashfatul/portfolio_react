@@ -82,7 +82,8 @@ $text-muted: rgb(78, 83, 93);
 
     strong {
         color: $black;
-        font-weight: 400;
+        font-weight: 600;
+        font-size: 13px;
     }
 
     ul {
@@ -114,7 +115,7 @@ $text-muted: rgb(78, 83, 93);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 10px;
+    margin-bottom: 30px;
 }
 
 .resume_header_name {
@@ -196,18 +197,19 @@ $text-muted: rgb(78, 83, 93);
         text-transform: uppercase;
         letter-spacing: 0.3px;
         color: $black !important;
+        border-bottom: 1px dashed #000;
     }
 }
 
 .resume_inner_about {
     margin-bottom: 10px !important;
+    line-height: 1.6;
 }
 
 .resume_inner_title {
     font-size: 15px;
     margin-bottom: 10px;
-    text-decoration: underline;
-    text-underline-offset: 4px;
+    border-bottom: 2px solid #00000080;
     text-transform: uppercase;
     font-weight: 500;
 
@@ -218,26 +220,20 @@ $text-muted: rgb(78, 83, 93);
 }
 
 .resume_duration {
-    padding: 2px 6px;
     font-size: 12px;
     line-height: 1.4;
-    background: rgb(243, 244, 246);
     color: $text-secondary !important;
-    border-radius: 3px;
-    border: 1px solid $border-color;
     white-space: nowrap;
 }
 
 .resume_subtitle {
     margin-top: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
 
     h3 {
         font-size: 14px;
         line-height: 1;
         margin: 0;
+        margin-bottom: 4px;
     }
 }
 
@@ -318,6 +314,19 @@ $text-muted: rgb(78, 83, 93);
             }
         }
 
+        .project_live_link {
+            font-size: 12px;
+            color: $text-secondary;
+            line-height: 1.35;
+            margin-top: 1px;
+
+            a {
+                color: $black;
+                text-decoration: none;
+                word-break: break-all;
+            }
+        }
+
         .project_description {
             font-size: 12px;
             color: $text-secondary;
@@ -349,24 +358,19 @@ h3.education_institution {
     }
 }
 
-.resume_education_item {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 10px;
-    margin-bottom: 10px;
-    
+.resume_education_item {    
     .resume_education_main {
         flex: 1;
     }
     
     .resume_education_coursework {
         flex: 1;
-        border: 1px solid #eee;
-        padding: 6px;
-        border-radius: 6px;
-        margin-top: 0;
-        margin-bottom: 0 !important;
+        border-inline-start: 2px solid #00000079;
+        padding: 4px;
+        padding-inline-start: 10px;
+        border-radius: 0px;
+        margin-top: 10px;
+        margin-bottom: 10px !important;
         
         strong {
             display: block;
@@ -591,5 +595,9 @@ h3.education_institution {
 
     .resume_container {
         box-shadow: none !important;
+
+        a {
+            text-decoration: none !important;
+        }
     }
 }

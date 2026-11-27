@@ -6,7 +6,7 @@ export default function Projects({ data }) {
   const [visibleCount, setVisibleCount] = useState(6);
 
   const allProjects = useMemo(() => {
-    return (data?.projects || []).filter(p => p.showcase);
+    return (data?.projects || []).filter(p => p.showcase && !p.hidden);
   }, [data]);
 
   const visibleProjects = allProjects.slice(0, visibleCount);

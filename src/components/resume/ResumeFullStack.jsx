@@ -15,7 +15,22 @@ const skillCategoryLabels = {
     practices: "Practices"
 }
 
+const renderLiveLink = (link) => {
+    if (!link) return null
+    return (
+        <p className="project_live_link">
+            <u>LIVE LINK:</u>{" "}
+            <a href={link} target="_blank" rel="noopener noreferrer">
+                {link}
+            </a>
+        </p>
+    )
+}
+
 const ResumeFullStack = () => {
+    const commercialProjects = resumeData.projects?.filter(p => p.category === 'Commercial' && !p.hidden) || []
+    const personalProjects = resumeData.projects?.filter(p => p.category === 'Personal' && !p.hidden) || []
+
     const handlePrint = () => {
         window.print()
     }
@@ -87,7 +102,7 @@ const ResumeFullStack = () => {
                     <p className="resume_inner_about">{resumeData.meta.about}</p>
                 </section>
 
-                {resumeData.achievements?.length > 0 && (
+                {/*resumeData.achievements?.length > 0 && (
                     <section>
                         <h2 className="resume_inner_title">Key Achievements</h2>
                         <div className="achievements_grid">
@@ -99,18 +114,17 @@ const ResumeFullStack = () => {
                             ))}
                         </div>
                     </section>
-                )}
+                )*/}
 
                 <section>
                     <h2 className="resume_inner_title">Work Experience</h2>
                     {resumeData.experience.map((item, index) => (
                         <article className="resume_education_experience_item" key={index}>
                             <div className="resume_subtitle">
-                                <h3>{item.company}</h3>
-                                <time className="resume_duration">{item.duration}</time>
-                            </div>
-                            <div className="resume_education_experience_position">
-                                <p><strong>{item.position}</strong></p>
+                                <h3>{item.company} - <time className="resume_duration">{item.duration}</time></h3>
+                                <div className="resume_education_experience_position">
+                                    <p><strong>{item.position}</strong></p>
+                                </div>
                             </div>
 
                             {item.impact?.length > 0 && (
@@ -135,12 +149,12 @@ const ResumeFullStack = () => {
                                 </div>
                             )}
 
-                            {resumeData.projects?.filter(p => p.category === 'Commercial')?.length > 0 && (
+                            {commercialProjects.length > 0 && (
                                 <div className="resume_projects_section">
                                     <h4>Key Projects</h4>
                                     <ul className="projects_list">
-                                        {resumeData.projects.filter(p => p.category === 'Commercial').slice(0, 6).map((project, idx) => (
-                                            <li className="project_item" key={idx}>
+                                        {commercialProjects.slice(0, 6).map((project, idx) => (
+                                            <li className="project_item" key={project.id || idx}>
                                                 <p className="project_header">
                                                     <strong>{project.name}</strong>
                                                     {project.type && (
@@ -150,6 +164,7 @@ const ResumeFullStack = () => {
                                                         <span className="project_tech"> [{project.techStack.join(", ")}]</span>
                                                     )}
                                                 </p>
+                                                {renderLiveLink(project.link)}
                                                 {project.description && (
                                                     <p className="project_description">{project.description}</p>
                                                 )}
@@ -171,12 +186,12 @@ const ResumeFullStack = () => {
                     ))}
                 </section>
 
-                {resumeData.projects?.filter(p => p.category === 'Personal')?.length > 0 && (
+                {personalProjects.length > 0 && (
                     <section>
                         <h2 className="resume_inner_title">Personal Projects</h2>
                         <ul className="projects_list">
-                            {resumeData.projects.filter(p => p.category === 'Personal').map((project, index) => (
-                                <li className="project_item" key={index}>
+                            {personalProjects.map((project, index) => (
+                                <li className="project_item" key={project.id || index}>
                                     <p className="project_header">
                                         <strong>
                                             {project.link ? (
@@ -191,6 +206,7 @@ const ResumeFullStack = () => {
                                             <span className="project_tech"> [{project.techStack.join(", ")}]</span>
                                         )}
                                     </p>
+                                    {renderLiveLink(project.link)}
                                     {project.description && (
                                         <p className="project_description">{project.description}</p>
                                     )}

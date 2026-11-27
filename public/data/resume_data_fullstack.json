@@ -182,6 +182,7 @@
          "name": "Aorabooks",
          "type": "Accounting Software",
          "description": "Converted Figma designs into responsive, production-ready interfaces for accounting dashboards, invoicing, and financial management modules.",
+         "link": "http://www.aorabooks.com/",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -202,6 +203,7 @@
          "name": "InfixLMS",
          "type": "Learning Management Software",
          "description": "Enhanced LMS modules with responsive UI upgrades, bug fixes, and feature-ready frontend integration.",
+         "link": "https://infixlms.ischooll.com/",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -222,6 +224,7 @@
          "name": "InfixEdu",
          "type": "School Management Software",
          "description": "Built production-ready frontend interfaces for school management features, including academic and administrative modules.",
+         "link": "https://infixedu.ischooll.com/",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -242,6 +245,7 @@
          "name": "Amazcart",
          "type": "E-commerce Platform",
          "description": "Built responsive e-commerce frontend interfaces, including product browsing, shopping cart, checkout, and account management.",
+         "link": "https://amazcart.ischooll.com/",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -260,6 +264,7 @@
          "name": "Lawcham",
          "type": "Law Firm Software",
          "description": "Built responsive frontend interfaces for legal workflow management by converting Figma designs into reusable production-ready components.",
+         "link": "https://lawcham.com/en/home",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -296,6 +301,7 @@
          "name": "Edulia",
          "type": "Theme for InfixEdu",
          "description": "Converted provided designs into a responsive frontend theme with reusable UI components for the InfixEdu platform.",
+         "link": "https://infixedu.ischooll.com/home",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -350,6 +356,7 @@
          "name": "Aorasoft",
          "type": "Company Website",
          "description": "Built the company website frontend by converting provided Figma designs into responsive, production-ready interfaces.",
+         "link": "https://aorasoft.com/",
          "techStack": [
             "Laravel Blade",
             "HTML",
@@ -364,6 +371,23 @@
          "showcase": true
       },
       {
+         "id": "prescriptionmanagement",
+         "name": "Prescription + Appointment Management",
+         "type": "Healthcare Management Web App",
+         "techStack": [
+            "Next.js",
+            "TypeScript",
+            "PostgreSQL",
+            "Tailwind CSS"
+         ],
+         "description": "Full-stack healthcare application for managing patient appointments and digital prescriptions with PostgreSQL persistence and a responsive Tailwind CSS interface.",
+         "link": "https://prescription-pi-coral.vercel.app/",
+         "gradient": "linear-gradient(135deg, #0ea5e9, #6366f1)",
+         "image": "/projects/prescriptionmanagement.png",
+         "category": "Personal",
+         "showcase": true
+      },
+      {
          "id": "aniya",
          "name": "Aniya",
          "type": "Baby Milestone Tracker",
@@ -374,7 +398,7 @@
             "Supabase"
          ],
          "description": "Private baby milestone tracker with growth charts, feeding/sleep logs, photo timeline, family sharing with role-based access, and PWA support. Deployed on Vercel.",
-         "link": "https://aniya-app.vercel.app",
+         "link": "https://aniya-app.vercel.app/",
          "gradient": "linear-gradient(135deg, #ff9966, #ff5e62)",
          "image": "/projects/aniya.png",
          "category": "Personal",
@@ -396,25 +420,8 @@
          "gradient": "linear-gradient(135deg, #11998e, #38ef7d)",
          "image": "/projects/aitravelplanner.png",
          "category": "Personal",
-         "showcase": true
-      },
-      {
-         "id": "ecommerce",
-         "name": "E-commerce Website",
-         "type": "Full-Stack E-commerce Application",
-         "techStack": [
-            "Next.js 16",
-            "MongoDB",
-            "NextAuth.js",
-            "ImageKit",
-            "Nodemailer"
-         ],
-         "description": "A full-stack e-commerce application built with Next.js 16, featuring authentication, product management, image uploads, and email integration.",
-         "link": "https://lwsfinal-beta.vercel.app/",
-         "gradient": "linear-gradient(135deg, #00c6ff, #0072ff)",
-         "image": "/projects/ecommerce.png",
-         "category": "Personal",
-         "showcase": true
+         "showcase": false,
+         "hidden": true
       },
       {
          "id": "messmanagement",
@@ -426,7 +433,7 @@
             "Vite"
          ],
          "description": "Mess management website built with Next.js 16 and Supabase, featuring real-time data synchronization.",
-         "link": "https://lwsfinal-beta.vercel.app/",
+         "link": "https://mess-management20.vercel.app/",
          "gradient": "linear-gradient(135deg, #f857a6, #ff5858)",
          "image": "/projects/messmanagement.png",
          "category": "Personal",
